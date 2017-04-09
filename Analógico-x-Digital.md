@@ -20,4 +20,6 @@
 
 ## 5. Mais estáveis já que pois trabalham com faixa de tensões.
 
-## 6. CIs podem ser integrados com muitos dispositivos.  
+## 6. CIs podem ser integrados com muitos dispositivos.
+
+### TOCCI, Ronald J.; WIDMER, Neal S. Sistemas digitais: principios e aplicacoes. 11. ed. São Paulo, SP: Pearson Prentice Hall, 2011. xx, 819 p. ISBN 9788576059226  
