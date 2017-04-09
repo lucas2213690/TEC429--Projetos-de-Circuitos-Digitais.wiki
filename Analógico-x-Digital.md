@@ -12,4 +12,12 @@
 
 ## 1. Mais fáceis de projetar.
 
-###  
+## 2. Mais fáceis de armazenar informações.
+
+## 3. Maior precisão.
+
+## 4. Pode ser programado.
+
+## 5. Mais estáveis já que pois trabalham com faixa de tensões.
+
+## 6. CIs podem ser integrados com muitos dispositivos.  
